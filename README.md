@@ -1,16 +1,32 @@
-## Hi there 👋
+# Mohammad Abd El Rahman
 
-<!--
-**mohamed-rahmen/mohamed-rahmen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Computer Science & Mathematics Graduate**
 
-Here are some ideas to get you started:
+B.Sc. in Computer Science and Mathematics from
+The Hebrew University of Jerusalem.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about solving complex technical problems
+and building efficient, modular, and maintainable software.
+
+## Technical Skills
+
+**Programming Languages**
+- C++ | C | Python | Java
+
+**Computer Science & Software Engineering**
+- Algorithms & Data Structures
+- Object-Oriented Programming
+- Software Design & Design Patterns
+- Operating Systems & Concurrent Programming
+- Debugging & Problem Solving
+
+## Areas of Interest
+
+- Software Architecture
+- Backend Development
+- Systems Programming
+- Algorithm Design & Optimization
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-abd-alrahmen/)
